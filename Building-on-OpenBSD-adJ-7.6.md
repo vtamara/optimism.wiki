@@ -1,3 +1,13 @@
+```
+% uname -a
+OpenBSD selah.pasosdeJesus.org 7.6 APRENDIENDODEJESUS.MP#1 amd64
+% git --version
+git version 2.46.1
+% go version
+go version go1.23.1 openbsd/amd64
+% node --version
+v20.17.0
+```
 
 https://docs.optimism.io/builders/node-operators/tutorials/node-from-source
 
