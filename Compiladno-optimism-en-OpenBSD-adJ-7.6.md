@@ -62,7 +62,7 @@ Se intenta el mismo procedimiento en rama master, pero se detiene por falta de "
 
 Se revisa paquete just para FreeBSD en <https://github.com/freebsd/freebsd-ports/blob/main/deskutils/just/Makefile> Está en rust, se compila con cargo.
 
-Se propone un paquete nuevo basado en /devel/elfcat
+Se propone un paquete nuevo basado en devel/elfcat reusando dependencias del porte para FreeBSD pero actualizandolas y completandolos para una versión más reciente de just.
 
 
 
