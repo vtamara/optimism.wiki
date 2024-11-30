@@ -32,4 +32,30 @@ github.com/quic-go/quic-go/internal/qtls
 gmake: *** [Makefile:32: op-node] Error 2
 ```
 
+Se intenta con base en las instrucciones de https://medium.com/@hiroyukinaito.eth/running-base-node-without-docker-part-1-323958adfeeb
+
+```
+mkdir op-stack 
+cd op-stack
+git clone https://github.com/ethereum-optimism/optimism.git --branch op-node/v1.7.5 --single-branch . && \
+    git switch -c branch-v1.7.5 && \
+    bash -c '[ "$(git rev-parse HEAD)" = "e87e5ef2b96893eb8b446da420f7ba7f3e3c5985" ]'
+cd op-node
+gmake VERSION=v1.7.5 op-node
+```
+
+Pero se detiene en 
+
+```
+...
+github.com/ethereum-optimism/optimism/op-node
+github.com/ethereum-optimism/optimism/op-node/cmd/networks
+command-line-arguments
+# command-line-arguments
+link: github.com/fjl/memsize: invalid reference to runtime.stopTheWorld
+gmake: *** [Makefile:24: op-node] Error 1
+```
+
+
+
 
