@@ -56,6 +56,13 @@ link: github.com/fjl/memsize: invalid reference to runtime.stopTheWorld
 gmake: *** [Makefile:24: op-node] Error 1
 ```
 
+Se debe a incompatibilidad de una herramienta usada por ethereum antes y que se quito recientemente.
+
+Se intenta el mismo procedimiento en rama master, pero se detiene por falta de "just"
+
+Se revisa paquete just para FreeBSD en <https://github.com/freebsd/freebsd-ports/blob/main/deskutils/just/Makefile> Está en rust, se compila con cargo.
+
+Se propone un paquete nuevo basado en /devel/elfcat
 
 
 
