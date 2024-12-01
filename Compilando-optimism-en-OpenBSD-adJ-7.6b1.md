@@ -93,7 +93,8 @@ cargo test
 
 Al correr pruebas de regresión se encontró:
 
-* Que faltaba una instrucción en la documentación y se reportó (<https://github.com/casey/just/issues/2491>) y aportó (<https://github.com/casey/just/pull/2492>).
-* Una prueba no pasaba porque espera el locale estándar, se reportó y aportó solución 
-* Dos pruebas no pasaban por falta de constantes para OpenBSD
+* Que faltaba una instrucción en la documentación y se reportó (<https://github.com/casey/just/issues/2491>) y aportó (<https://github.com/casey/just/pull/2492>) a lo que casey respondió con otro PR: https://github.com/casey/just/pull/2493
+* Una prueba no pasaba porque espera el locale estándar, se reportó <https://github.com/casey/just/issues/2494> y aportó solución <https://github.com/casey/just/pull/2495>
+* Dos pruebas no pasaban por falta de constantes para OpenBSD/adJ. Se ubicaron uso de constantes macos y Macos e imitando se agregó  soporte para OpenBSD con lo que ya pasaron las dos pruebas.
+
 
