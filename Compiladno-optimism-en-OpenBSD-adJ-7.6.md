@@ -7,6 +7,8 @@ git version 2.46.1
 go version go1.23.1 openbsd/amd64
 % node --version
 v20.17.0
+% rustc --version
+rustc 1.81.0 (eeb90cda1 2024-09-04) (built from a source tarball)
 ```
 
 https://docs.optimism.io/builders/node-operators/tutorials/node-from-source
