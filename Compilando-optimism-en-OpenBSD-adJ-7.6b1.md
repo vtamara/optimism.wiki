@@ -79,9 +79,21 @@ Tras ese largo proceso en un adJ 7.5 se detuvo con:
 error: package `just v1.37.0 (/usr/ports/pobj/just-1.37.0/just-1.37.0)` cannot be built because it requires rustc 1.74 or newer, while the currently active rustc version is 1.72.1
 ```
 
-Se continuó en un adJ 7.6beta1 donde se completó y fue posible instalar
+Se continuó en un adJ 7.6beta1 donde se completó y fue posible instalar, el porte resultante queda en <https://gitlab.com/pasosdeJesus/adJ/-/tree/main/arboldes/usr/ports/mystuff/devel/just>
 
-Al correr pruebas de regresión siguiendo instrucciones del README se encontró:
+
+Se lograron correr pruebas de regresión en `/usr/ports/pobj` siguiendo el `README.md`, aunque es más simple:
+
+```
+git clone git@github.com:casey/just.git/
+cargo build
+cargo install --path .   # Instalará en la ruta configurada para rust que en OpenBSD es /usr/local/bin y en Linux con rustup es ~/.cargo/bin
+cargo test
+```
+
+Al correr pruebas de regresión se encontró:
 
 * Que faltaba una instrucción en la documentación y se reportó (<https://github.com/casey/just/issues/2491>) y aportó (<https://github.com/casey/just/pull/2492>).
-* Que al menos una prueba esperaba el locale estándar, se reportó y aportó solución 
+* Una prueba no pasaba porque espera el locale estándar, se reportó y aportó solución 
+* Dos pruebas no pasaban por falta de constantes para OpenBSD
+
