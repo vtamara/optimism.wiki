@@ -11,19 +11,23 @@ v20.17.0
 rustc 1.81.0 (eeb90cda1 2024-09-04) (built from a source tarball)
 ```
 
+# 1. Mala documentación 1
+
 https://docs.optimism.io/builders/node-operators/tutorials/node-from-source
 
 Se intenta con [op-node v1.10.0 - Sepolia Holocene](https://github.com/ethereum-optimism/optimism/releases/tag/op-node%2Fv1.10.0)
 
-No opera pnpm install por falta de package.json
+No opera `pnpm install` por falta de `package.json`
+
+# 2. Mala documentación 2
 
 Se intenta con instrucciones de:
 
 https://github.com/ethereum-optimism/optimism/blob/op-node/v1.10.0/CONTRIBUTING.md#development-quick-start
 
-Y con rama master
+Y con rama `master`
 
-Avanza gmake build excepto:
+Avanza `gmake build` excepto:
 ```
 make -C ./op-node op-node
 env GO111MODULE=on GOOS= GOARCH= go build -v -ldflags "-X main.GitCommit= -X main.GitDate= -X github.com/ethereum-optimism/optimism/op-node/version.Version=v0.0.0 -X github.com/ethereum-optimism/optimism/op-node/version.Meta=" -o ./bin/op-node ./cmd/main.go
@@ -33,6 +37,8 @@ github.com/quic-go/quic-go/internal/qtls
 *** Error 1 in /home/vtamara/comp/go/optimism/op-node (Makefile:12 'op-node')
 gmake: *** [Makefile:32: op-node] Error 2
 ```
+
+# 3. Documentación no oficial más confiable
 
 Se intenta con base en las instrucciones de https://medium.com/@hiroyukinaito.eth/running-base-node-without-docker-part-1-323958adfeeb
 
@@ -58,17 +64,20 @@ link: github.com/fjl/memsize: invalid reference to runtime.stopTheWorld
 gmake: *** [Makefile:24: op-node] Error 1
 ```
 
-Se debe a incompatibilidad de una herramienta usada por ethereum antes y que se quito recientemente.
+Se debe a incompatibilidad de una herramienta usada por ethereum con go 1.23 antes y que se quito recientemente.
 
-Se intenta el mismo procedimiento en rama master, pero se detiene por falta de "just"
+Se intenta el mismo procedimiento en rama `master`, pero se detiene por falta de `just`
 
-Se revisa paquete just para FreeBSD en <https://github.com/freebsd/freebsd-ports/blob/main/deskutils/just/Makefile> Está en rust, se compila con cargo.
+# 4. `just` en OpenBSD/adJ
 
-Se propone un paquete nuevo basado en devel/elfcat reusando dependencias del porte para FreeBSD pero actualizandolas y completandolos para una versión más reciente de just (en un largo proceso de prueba y actualización paquete por paquete para dar con la versión correcta de cada uno).
+Se revisa paquete `just` para FreeBSD en <https://github.com/freebsd/freebsd-ports/blob/main/deskutils/just/Makefile> Está en rust, se compila con `cargo`.
 
-Tras ese largo proceso se detuvo en adJ 7.5 con:
+Se propone un paquete nuevo basado en `devel/elfcat` reusando dependencias del porte para FreeBSD pero actualizandolas y completandolos para una versión más reciente de `just` (en un largo proceso de prueba y actualización paquete por paquete para dar con la versión correcta de cada uno).
+
+Tras ese largo proceso en un adJ 7.5 se detuvo con:
 ```
 error: package `just v1.37.0 (/usr/ports/pobj/just-1.37.0/just-1.37.0)` cannot be built because it requires rustc 1.74 or newer, while the currently active rustc version is 1.72.1
 ```
 
+Se continuó en un adJ 7.6beta1
 
