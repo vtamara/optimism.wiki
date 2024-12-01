@@ -79,5 +79,9 @@ Tras ese largo proceso en un adJ 7.5 se detuvo con:
 error: package `just v1.37.0 (/usr/ports/pobj/just-1.37.0/just-1.37.0)` cannot be built because it requires rustc 1.74 or newer, while the currently active rustc version is 1.72.1
 ```
 
-Se continuó en un adJ 7.6beta1
+Se continuó en un adJ 7.6beta1 donde se completó y fue posible instalar
 
+Al correr pruebas de regresión siguiendo instrucciones del README se encontró:
+
+* Que faltaba una instrucción en la documentación y se reportó (<https://github.com/casey/just/issues/2491>) y aportó (<https://github.com/casey/just/pull/2492>).
+* Que al menos una prueba esperaba el locale estándar, se reportó y aportó solución 
