@@ -64,5 +64,9 @@ Se revisa paquete just para FreeBSD en <https://github.com/freebsd/freebsd-ports
 
 Se propone un paquete nuevo basado en devel/elfcat reusando dependencias del porte para FreeBSD pero actualizandolas y completandolos para una versión más reciente de just (en un largo proceso de prueba y actualización paquete por paquete para dar con la versión correcta de cada uno).
 
+Tras ese largo proceso se detuvo en adJ 7.5 con:
+```
+error: package `just v1.37.0 (/usr/ports/pobj/just-1.37.0/just-1.37.0)` cannot be built because it requires rustc 1.74 or newer, while the currently active rustc version is 1.72.1
+```
 
 
