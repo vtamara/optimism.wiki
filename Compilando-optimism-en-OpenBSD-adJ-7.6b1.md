@@ -125,6 +125,8 @@ CRIT [12-02|11:08:25.527] Application failed                       message="fail
 % git clone https://github.com/ethereum-optimism/op-geth.git
 % cd op-geth
 % go run build/ci.go install -static ./cmd/geth
+% ./build/bin/geth -v
+geth version untagged-b84907bf-20241126 
 ```
 
 
