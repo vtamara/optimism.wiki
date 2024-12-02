@@ -101,14 +101,21 @@ Al correr pruebas de regresión se encontró:
 
 # 5. Compilación de `op_node` 
 
-Con el `just` portado, no se logró con `just` pero si con `/usr/local/bin/just`
+Con el `just` portado, no se logró con `just` pero si con 
 
+```sh
+% cd op-node
+% /usr/local/bin/just`
+```
+
+y se ejecuta con:
 ```
 % ./bin/op-node -v
 op-node version untagged-b2f66287-1732981901
 % ./bin/op-node    
 CRIT [12-02|11:08:25.527] Application failed                       message="failed to setup: unable to create the rollup node config: flag l1 is required"
 ```
+
 
 
 
