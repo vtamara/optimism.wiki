@@ -117,5 +117,16 @@ CRIT [12-02|11:08:25.527] Application failed                       message="fail
 ```
 
 
+# 5. Compilación de `op_eth` 
+
+
+```sh
+% cd ~/comp/go/
+% git clone https://github.com/ethereum-optimism/op-geth.git
+% cd op-geth
+% go run build/ci.go install -static ./cmd/geth
+```
+
+
 
 
