@@ -95,6 +95,11 @@ Al correr pruebas de regresión se encontró:
 
 * Que faltaba una instrucción en la documentación y se reportó (<https://github.com/casey/just/issues/2491>) y aportó (<https://github.com/casey/just/pull/2492>) a lo que casey respondió con otro PR: https://github.com/casey/just/pull/2493
 * Una prueba no pasaba porque espera el locale estándar, se reportó <https://github.com/casey/just/issues/2494> y aportó solución <https://github.com/casey/just/pull/2495>
-* Dos pruebas no pasaban por falta de constantes para OpenBSD/adJ. Se ubicaron uso de constantes macos y Macos e imitando se agregó  soporte para OpenBSD con lo que ya pasaron las dos pruebas.
+* Dos pruebas no pasaban por falta de atributo para OpenBSD/adJ comos se reportó <https://github.com/casey/just/issues/2496>. Se ubicó el uso del atributo macos e imitandolo se agregó atributo para OpenBSD con lo que ya pasaron las dos pruebas en adJ y Ubuntu. Se aportó la solución <https://github.com/casey/just/pull/2497> y fue mejorada e integrada por el autor.
+* Se completó el porte de `just`, se planea aportar a OpenBSD con la próxima versión de just que incluya los cambios.
 
+
+# 5. Compilación de `op_node` 
+
+No se logró con `just` pero si con `/usr/local/bin/just`
 
