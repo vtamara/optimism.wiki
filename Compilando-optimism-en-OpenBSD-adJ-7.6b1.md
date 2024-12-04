@@ -11,7 +11,7 @@ v20.17.0
 rustc 1.81.0 (eeb90cda1 2024-09-04) (built from a source tarball)
 ```
 
-# 1. Mala documentación 1
+# 1. Mala documentación oficial 1
 
 https://docs.optimism.io/builders/node-operators/tutorials/node-from-source
 
@@ -19,7 +19,7 @@ Se intenta con [op-node v1.10.0 - Sepolia Holocene](https://github.com/ethereum-
 
 No opera `pnpm install` por falta de `package.json`
 
-# 2. Mala documentación 2
+# 2. Mala documentación oficial 2
 
 Se intenta con instrucciones de:
 
