@@ -38,7 +38,7 @@ github.com/quic-go/quic-go/internal/qtls
 gmake: *** [Makefile:32: op-node] Error 2
 ```
 
-# 3. Documentación no oficial más confiable
+# 3. Artículo no oficial más confiable
 
 Se intenta con base en las instrucciones de https://medium.com/@hiroyukinaito.eth/running-base-node-without-docker-part-1-323958adfeeb
 
