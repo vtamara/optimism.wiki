@@ -172,5 +172,7 @@ Por otra parte https://celo-baklava.blockscout.com/ muestra menos de 28'000.000 
 
 No se han visto muchos recursos para baklava y segúnu documento de Noviembre (que parece oficial) las pruebas deben seguirse haciendo con Alfajores.
 
-# Corriendo Alfajores en adJ
+# Analizando contenedor
+
+
 
