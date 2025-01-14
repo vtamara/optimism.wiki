@@ -174,5 +174,15 @@ No se han visto muchos recursos para baklava y segúnu documento de Noviembre (q
 
 # Analizando contenedor
 
+```
+$ ./usr/local/bin/geth version
+Celo
+Version: 1.8.4-stable
+Architecture: amd64
+Go Version: go1.19.13
+Operating System: linux
+GOPATH=
+GOROOT=
 
 
+```
