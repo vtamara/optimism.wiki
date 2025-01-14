@@ -117,7 +117,7 @@ CRIT [12-02|11:08:25.527] Application failed                       message="fail
 ```
 
 
-# 5. Compilación de `op_eth` 
+# 6. Compilación de `op_eth` 
 
 
 ```sh
@@ -130,5 +130,10 @@ geth version untagged-b84907bf-20241126
 ```
 
 
+# Corriendo en Linux con Docker
+
+Siguiendo https://docs.celo.org/cel2/l2-operator-guide primero se intentó con https://github.com/vtamara/celo-l2-node-docker-compose?tab=readme-ov-file clonado de https://github.com/celo-org/celo-l2-node-docker-compose pero no presentaba progreso en sincronización.
+
+Después se intentó con las instrucciones de https://docs.celo.org/network/node/run-alfajores
 
 
