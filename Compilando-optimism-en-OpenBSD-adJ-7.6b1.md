@@ -200,5 +200,12 @@ c93c43a0438f   8 months ago   LABEL commit= version= buildnum=                0B
 <missing>      8 months ago   /bin/sh -c #(nop)  CMD ["bash"]                 0B        
 <missing>      8 months ago   /bin/sh -c #(nop) ADD file:4b1be1de1a1e5aa60…   74.8MB    
 
+$  cat run_geth_in_docker.sh 
+# Prevent error related to running geth without a tty
+# 150 is an arbitrary choice, which seems good enough
+stty cols 150
+sleep 1
+exec geth "$@"
+
 
 ```
