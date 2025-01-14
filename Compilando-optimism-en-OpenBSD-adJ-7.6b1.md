@@ -132,8 +132,20 @@ geth version untagged-b84907bf-20241126
 
 # Corriendo en Linux con Docker
 
+```
+$ uname -a
+Linux shela 6.11.0-13-generic #14-Ubuntu SMP PREEMPT_DYNAMIC Sat Nov 30 23:51:51 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+$ lsb_release --all
+No LSB modules are available.
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.10
+Release:	24.10
+Codename:	oracular
+```
+
 Siguiendo https://docs.celo.org/cel2/l2-operator-guide primero se intentó con https://github.com/vtamara/celo-l2-node-docker-compose?tab=readme-ov-file clonado de https://github.com/celo-org/celo-l2-node-docker-compose pero no presentaba progreso en sincronización.
 
-Después se intentó con las instrucciones de https://docs.celo.org/network/node/run-alfajores
+Después se intentó con las instrucciones de https://docs.celo.org/network/node/run-alfajores que resultaron simples y directas.
+
 
 
