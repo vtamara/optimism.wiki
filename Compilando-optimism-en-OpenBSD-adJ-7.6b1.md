@@ -171,3 +171,6 @@ Y el tiempo de completación en 64 horas o 3 días.
 Por otra parte https://celo-baklava.blockscout.com/ muestra menos de 28'000.000 por lo que si la velocidad de sincronización es similar estaría lista en 50 horas que es casí 2 días.
 
 No se han visto muchos recursos para baklava y segúnu documento de Noviembre (que parece oficial) las pruebas deben seguirse haciendo con Alfajores.
+
+# Corriendo Alfajores en adJ
+
