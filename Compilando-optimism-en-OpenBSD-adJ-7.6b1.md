@@ -147,7 +147,7 @@ $ node --version
 v20.16.0
 ```
 
-Siguiendo https://docs.celo.org/cel2/l2-operator-guide primero se intentó con https://github.com/vtamara/celo-l2-node-docker-compose?tab=readme-ov-file clonado de https://github.com/celo-org/celo-l2-node-docker-compose pero no presentaba progreso en sincronización.
+Siguiendo https://docs.celo.org/cel2/l2-operator-guide primero se intentó con https://github.com/vtamara/celo-l2-node-docker-compose?tab=readme-ov-file clonado de https://github.com/celo-org/celo-l2-node-docker-compose pero no presentaba progreso en sincronización.  Se propusieron unas pequeñas mejoras: https://github.com/celo-org/celo-l2-node-docker-compose/pull/24
 
 Después se intentó con las instrucciones de https://docs.celo.org/network/node/run-alfajores que resultaron simples y directas.
 
