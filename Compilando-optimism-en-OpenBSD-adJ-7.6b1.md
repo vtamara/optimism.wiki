@@ -141,6 +141,10 @@ Distributor ID:	Ubuntu
 Description:	Ubuntu 24.10
 Release:	24.10
 Codename:	oracular
+$ git --version
+git version 2.45.2
+$ node --version
+v20.16.0
 ```
 
 Siguiendo https://docs.celo.org/cel2/l2-operator-guide primero se intentó con https://github.com/vtamara/celo-l2-node-docker-compose?tab=readme-ov-file clonado de https://github.com/celo-org/celo-l2-node-docker-compose pero no presentaba progreso en sincronización.
