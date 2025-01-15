@@ -117,7 +117,7 @@ CRIT [12-02|11:08:25.527] Application failed                       message="fail
 ```
 
 
-# 6. Compilación de `op_eth` 
+# 6. Compilación de `op_geth` 
 
 
 ```sh
