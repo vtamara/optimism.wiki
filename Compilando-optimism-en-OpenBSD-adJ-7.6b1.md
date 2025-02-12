@@ -149,7 +149,7 @@ v20.16.0
 
 Siguiendo https://docs.celo.org/cel2/l2-operator-guide primero se intentó con https://github.com/vtamara/celo-l2-node-docker-compose?tab=readme-ov-file clonado de https://github.com/celo-org/celo-l2-node-docker-compose pero no presentaba progreso en sincronización.  Se propusieron unas pequeñas mejoras: https://github.com/celo-org/celo-l2-node-docker-compose/pull/24
 
-Después se intentó con las instrucciones de https://docs.celo.org/network/node/run-alfajores que resultaron simples y directas.  Tras estas se ve progreso en sincronización porque https://celo-alfajores.blockscout.com/ muestra casi 36'000.000 de bloques y se ve:
+Después se intentó con las instrucciones de https://docs.celo.org/network/node/run-alfajores que resultaron simples y directas pero para correr la versión obsoleta de CELO sobre L1 que está siendo reemplazada.  Tras estas se ve progreso en sincronización porque https://celo-alfajores.blockscout.com/ muestra casi 36'000.000 de bloques y se ve:
 ```
 $ docker ps
 ...
@@ -170,7 +170,6 @@ Y el tiempo de completación en 64 horas o 3 días.
 
 Por otra parte https://celo-baklava.blockscout.com/ muestra menos de 28'000.000 por lo que si la velocidad de sincronización es similar estaría lista en 50 horas que es casí 2 días.
 
-No se han visto muchos recursos para baklava y segúnu documento de Noviembre (que parece oficial) las pruebas deben seguirse haciendo con Alfajores.
 
 # Analizando contenedor
 
